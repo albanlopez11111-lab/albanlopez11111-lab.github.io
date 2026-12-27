@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Alban Lopez</title>
+  <meta name="description" content="Contacter Alban Lopez pour une alternance en vente et management du point de vente.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="Contact · Alban Lopez">
+  <meta property="og:description" content="Contacter Alban Lopez pour une alternance en vente et management du point de vente.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- BANDEAU DU HAUT -->
+  <a class="topbar" href="motivation.html"><span class="dot" aria-hidden="true"></span><strong>Disponible pour une alternance</strong> · vente et management du point de vente</a>
+
+  <!-- EN-TÊTE ET MENU (identique sur toutes les pages) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Alban Lopez, retour à l’accueil">AL</a>
+      <nav class="nav" id="site-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="experiences.html">Expériences</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Une alternance, un projet, une question ?</h1>
+        <p class="lead">Écrivez-moi, je vous réponds rapidement.</p>
+      </div>
+    </section>
+
+    <section class="section--tight">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <a class="card card--yellow mail-card" href="mailto:albanlopez09000@gmail.com">
+            <span class="label">Par e-mail</span>
+            <p class="big">albanlopez09000@gmail.com</p>
+            <span class="more">Écrire un e-mail</span>
+          </a>
+          <div class="side-links">
+            <p class="lead" style="margin-bottom:6px">Vous préférez lire mon parcours avant de m’écrire ?</p>
+            <div class="btn-row">
+              <a class="btn btn-ghost" href="files/CV_Alban_Lopez.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Télécharger mon CV</a>
+              <!-- LinkedIn : remplace TON-PROFIL par ton adresse de profil -->
+              <a class="btn btn-ghost" href="https://www.linkedin.com/in/TON-PROFIL" data-linkedin target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.37 2.45 4.37 5.63v5.82h-4v-5.16c0-1.23-.02-2.82-1.72-2.82-1.72 0-1.98 1.34-1.98 2.73v5.25h-4z"/></svg>LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <div class="card card--white form-card reveal">
+          <h2 style="font-size:clamp(1.6rem,2.6vw,2.2rem)">Envoyer un message</h2>
+          <!-- Le bouton ouvre la messagerie du visiteur avec le message déjà rédigé (voir js/main.js). -->
+          <form id="contact-form" data-to="albanlopez09000@gmail.com">
+            <div class="field-group">
+              <label for="name">Nom <small>(obligatoire)</small></label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field-group">
+              <label for="email">E-mail <small>(obligatoire)</small></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+            </div>
+            <div class="field-group">
+              <label for="message">Message <small>(obligatoire)</small></label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Envoyer le message</button>
+            <p class="form-note" id="form-status" role="status">Le bouton ouvre votre messagerie avec le message prêt à envoyer.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE (identique sur toutes les pages) -->
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-title">Prêt à passer <em>sur le terrain.</em></p>
+        <div class="btn-row">
+          <a class="btn btn-light" href="contact.html">Contact</a>
+          <a class="btn btn-outline-light" href="files/CV_Alban_Lopez.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CV (PDF)</a>
+          <!-- LinkedIn : remplace TON-PROFIL par ton adresse de profil -->
+          <a class="btn btn-outline-light" href="https://www.linkedin.com/in/TON-PROFIL" data-linkedin target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.37 2.45 4.37 5.63v5.82h-4v-5.16c0-1.23-.02-2.82-1.72-2.82-1.72 0-1.98 1.34-1.98 2.73v5.25h-4z"/></svg>LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-id"><a class="brand" href="index.html" aria-label="Retour à l’accueil">AL</a><span>Alban Lopez · BUT Techniques de Commercialisation · IUT de Toulouse</span></div>
+        <nav aria-label="Liens du pied de page">
+          <a href="mailto:albanlopez09000@gmail.com">albanlopez09000@gmail.com</a>
+          <a href="mentions-legales.html">Mentions légales et confidentialité</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

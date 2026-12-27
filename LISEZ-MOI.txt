@@ -1,0 +1,36 @@
+PORTFOLIO D'ALBAN LOPEZ : MODE D'EMPLOI
+========================================
+
+Ouvrir le site : double-clique sur index.html.
+
+Où modifier quoi
+- Les textes : ouvre le fichier .html de la page dans un éditeur de texte
+  (Bloc-notes, VS Code…) et change le texte entre les balises. Des commentaires
+  <!-- EN MAJUSCULES --> indiquent chaque section.
+- Les couleurs : css/style.css, tout en haut (bloc :root). Change les codes
+  des couleurs, tout le site suit. Jaune = --yellow, vert forêt = --forest.
+- Ton CV : remplace files/CV_Alban_Lopez.pdf par la nouvelle version, en gardant le même nom.
+- Ta photo : remplace img/alban-portrait.jpg (image carrée, 900 x 900 px conseillée).
+- LinkedIn : dans chaque page, remplace TON-PROFIL dans
+  https://www.linkedin.com/in/TON-PROFIL par ton adresse de profil
+  (astuce VS Code : Ctrl+Maj+H pour remplacer dans tous les fichiers).
+  Tant que TON-PROFIL est présent, le bouton LinkedIn reste masqué.
+- Ajouter un document téléchargeable :
+  1. place le fichier dans files/ (nom sans espace, ex. Com_Mon_projet.pdf) ;
+  2. place une image d'aperçu du même nom en .jpg dans img/docs/ ;
+  3. dans la page de compétence, copie un bloc <article class="doc ..."> de la
+     section « DOCUMENTS À TÉLÉCHARGER » et change le titre et le nom du fichier.
+- Ajouter un document sous une réalisation : dans realisations.html ou dans une
+  page de compétence, retire les signes <!-- et --> autour de la ligne
+  "Pour ajouter un document" et indique le chemin du fichier. Place le fichier
+  dans le dossier files/.
+- Ajouter une carte dans un carrousel : copie un bloc <article class="slide ...">.
+
+À faire avant la mise en ligne
+- mentions-legales.html : compléter le nom de l'hébergeur (surligné "À compléter").
+- Formulaire de contact : il ouvre la messagerie du visiteur (mailto). Pour recevoir
+  les messages directement, brancher plus tard un service comme Formspree.
+- Héberger le site (Netlify, GitHub Pages, OVH…) : il suffit d'envoyer tout le dossier.
+
+Le menu et le pied de page sont répétés dans chaque page : si tu changes le menu,
+modifie-le dans toutes les pages.
